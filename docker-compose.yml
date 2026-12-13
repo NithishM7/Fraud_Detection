@@ -1,0 +1,7 @@
+services:
+  redis:
+    image: redis:7
+  api:
+    build: .
+    ports: ["8000:8000"]
+    environment: {REDIS_HOST: redis}
