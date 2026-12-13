@@ -1,0 +1,14 @@
+numpy
+pandas
+scikit-learn
+lightgbm
+xgboost
+duckdb
+mlflow
+redis
+fastapi
+uvicorn
+httpx
+joblib
+torch
+pytest
