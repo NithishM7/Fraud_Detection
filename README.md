@@ -39,7 +39,7 @@ Only past transactions are used, to prevent data leakage.
 | False positive rate | 1.9% | 1.8% |
 
 - Debit transformer PR-AUC: 0.982
-- Stream processing latency (p99): [3.67ms] ms in Google Colab
+- Stream processing latency (p99): [3.67ms] in Google Colab
 
 ## Run in Google Colab
 Upload `fraud_detection_colab.ipynb` and choose **Runtime > Run all**.
